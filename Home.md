@@ -9,5 +9,4 @@ Nombre del profesor: Miguel Angel Tovar
 Este trabajo presenta el análisis y especificación de requisitos de un sistema de gestión de pedidos para una cafetería. El sistema busca digitalizar el proceso de venta, permitiendo a clientes, meseros, cajeros, cocineros y administradores registrar, controlar y seguir los pedidos de forma eficiente, segura y fácil de usar.
 
 Mapa de historia de usuarios:
-<img width="2100" height="800" alt="image" src="https://github.com/user-attachments/assets/8216d28a-e891-4df0-b59c-613a8d7fa6ce" />
-
+<img width="1800" height="500" alt="image" src="https://github.com/user-attachments/assets/0ebe2921-c720-43f7-871f-a62e5ec1fcae" />
